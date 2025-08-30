@@ -35,6 +35,14 @@
         <button type="submit">Gönder</button>
     </form>
 
+<form id="myForm" method="GET">
+        <input type="text" name="q">
+        <input type="text" name="isim">
+        <input type="email" name="email">
+
+        <button type="submit">Gönder</button>
+    </form>
+
     <?php
 if (isset($_GET['tema'])) {
     $tema = $_GET['tema'];
